@@ -300,7 +300,6 @@
     (ok true)
   )
 )
-
 ;; Purchase listed token (with timestamp validation)
 (define-public (purchase (token-id uint) (current-timestamp uint))
   (let (
