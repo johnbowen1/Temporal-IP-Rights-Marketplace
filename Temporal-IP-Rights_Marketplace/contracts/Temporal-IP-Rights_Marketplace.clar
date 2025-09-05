@@ -352,7 +352,6 @@
     (ok true)
   )
 )
-
 ;; Set operator authorization
 (define-public (set-approval-for-all (operator principal) (approved bool))
   (begin
