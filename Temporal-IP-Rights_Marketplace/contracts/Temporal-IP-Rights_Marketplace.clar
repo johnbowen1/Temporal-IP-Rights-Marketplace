@@ -223,7 +223,6 @@
     false
   )
 )
-
 ;; Transfer token ownership (with timestamp validation)
 (define-public (transfer (token-id uint) (sender principal) (recipient principal) (current-timestamp uint))
   (begin
