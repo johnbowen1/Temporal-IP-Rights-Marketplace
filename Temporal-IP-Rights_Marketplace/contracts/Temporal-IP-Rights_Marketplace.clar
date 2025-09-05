@@ -142,7 +142,6 @@
 )
 
 ;; Public Functions
-
 ;; Mint new temporal IP rights
 (define-public (mint-ip-rights 
   (title (string-ascii 256))
