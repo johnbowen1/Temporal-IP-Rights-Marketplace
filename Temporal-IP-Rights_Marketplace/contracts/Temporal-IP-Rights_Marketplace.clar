@@ -253,7 +253,6 @@
     (ok true)
   )
 )
-
 ;; List token for sale (with timestamp validation)
 (define-public (list-for-sale (token-id uint) (price uint) (current-timestamp uint))
   (begin
