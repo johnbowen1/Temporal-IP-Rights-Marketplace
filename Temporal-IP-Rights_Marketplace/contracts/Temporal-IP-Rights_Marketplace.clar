@@ -284,7 +284,6 @@
     (ok true)
   )
 )
-
 ;; Remove listing
 (define-public (unlist (token-id uint))
   (let ((listing (unwrap! (map-get? marketplace-listings token-id) ERR-NOT-FOUND)))
