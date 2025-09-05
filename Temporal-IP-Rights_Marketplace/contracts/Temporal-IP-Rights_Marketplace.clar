@@ -216,7 +216,6 @@
     (ok true)
   )
 )
-
 ;; Check if token is marked as expired
 (define-read-only (is-token-marked-expired (token-id uint))
   (match (map-get? token-expiration-status token-id)
