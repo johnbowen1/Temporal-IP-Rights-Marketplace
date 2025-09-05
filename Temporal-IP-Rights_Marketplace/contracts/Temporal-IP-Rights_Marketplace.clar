@@ -188,7 +188,6 @@
     (ok token-id)
   )
 )
-
 ;; Mark token as expired (anyone can call with valid timestamp proof)
 (define-public (mark-token-expired (token-id uint) (current-timestamp uint))
   (let ((ip-info (unwrap! (map-get? ip-rights token-id) ERR-NOT-FOUND)))
