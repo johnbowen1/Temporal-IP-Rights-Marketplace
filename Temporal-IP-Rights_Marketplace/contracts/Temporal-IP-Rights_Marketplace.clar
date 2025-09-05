@@ -434,7 +434,6 @@
     (ok true)
   )
 )
-
 ;; Get detailed token information including ownership and listing status
 (define-read-only (get-token-details (token-id uint))
   (match (map-get? ip-rights token-id)
