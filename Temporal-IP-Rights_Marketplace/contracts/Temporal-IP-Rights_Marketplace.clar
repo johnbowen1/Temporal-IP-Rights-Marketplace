@@ -370,7 +370,6 @@
     (ok true)
   )
 )
-
 ;; Burn expired tokens (only after being marked as expired)
 (define-public (burn-expired-token (token-id uint))
   (let ((ip-info (unwrap! (map-get? ip-rights token-id) ERR-NOT-FOUND)))
